@@ -1,0 +1,10 @@
+{
+  "name": "知识产权智能拓客系统",
+  "description": "为知识产权机构及销售团队打造的专业级客户智能拓客软件。集成企业专利数据矩阵、AI智能需求分析、PDF项目评估报告、智能销售话术生成，以及完整的CRM销售阶段管理和多维数据漏斗看板。",
+  "requestFramePermissions": [
+    "notifications"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
